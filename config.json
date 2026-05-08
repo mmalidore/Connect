@@ -1,0 +1,20 @@
+{
+  "agentry_snapshot_path": "data/agentry_snapshot.json",
+  "processed_log_path": "data/processed_log.json",
+  "summary_log_path": "data/summary_log.json",
+  "tracker_type": "SQL",
+  "tracker_config": {
+    "airtable_api_key": "YOUR_AIRTABLE_API_KEY",
+    "airtable_base_id": "YOUR_BASE_ID",
+    "notion_api_key": "YOUR_NOTION_API_KEY",
+    "notion_database_id": "YOUR_DATABASE_ID",
+    "sharepoint_site_url": "https://YOUR_TENANT.sharepoint.com/sites/YOUR_SITE",
+    "sharepoint_excel_path": "data/sharepoint_tracker.xlsx",
+    "sql_connection_string": "data/connect_tracker.db"
+  },
+  "summary_schedule": {
+    "daily_hour": 18,
+    "weekly_day": "Friday",
+    "weekly_hour": 18
+  }
+}

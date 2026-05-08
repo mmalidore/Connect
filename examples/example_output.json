@@ -1,0 +1,17 @@
+{
+  "id": "msg-001",
+  "date": "2026-05-07",
+  "activity_type": "Feedback Moment",
+  "summary": "Customer called about a permission issue and we resolved the login error.",
+  "impact": null,
+  "follow_up": "Follow up with the identity team tomorrow.",
+  "source": "Teams Chat",
+  "link_to_original": "https://teams.microsoft.com/l/message/001",
+  "feedback": {
+    "type": "Positive",
+    "strengths_observed": "The client praised the responsive troubleshooting",
+    "areas_for_growth": null,
+    "example_behavior": "Customer called about a permission issue and we resolved the login error.",
+    "recommended_feedback_text": "Strength observed: The client praised the responsive troubleshooting. Example behavior: Customer called about a permission issue and we resolved the login error."
+  }
+}

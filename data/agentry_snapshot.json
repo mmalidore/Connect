@@ -1,0 +1,23 @@
+[
+  {
+    "id": "msg-001",
+    "timestamp": "2026-05-07T14:24:00",
+    "source": "Teams Chat",
+    "text": "Customer called about a permission issue and we resolved the login error. Follow up with the identity team tomorrow. The client provided positive feedback on the quick resolution.",
+    "link_to_original": "https://teams.microsoft.com/l/message/001"
+  },
+  {
+    "id": "email-002",
+    "timestamp": "2026-05-07T15:10:00",
+    "source": "Email",
+    "text": "The client provided feedback that our deployment document is unclear. We have scheduled a review meeting.",
+    "link_to_original": "mailto:user@example.com"
+  },
+  {
+    "id": "icm-003",
+    "timestamp": "2026-05-07T16:05:00",
+    "source": "ICM",
+    "text": "Investigated the incident and identified a root cause in the backend service. Impact to customer SLA is expected to be minimal.",
+    "link_to_original": null
+  }
+]

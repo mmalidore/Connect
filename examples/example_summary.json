@@ -1,0 +1,6 @@
+{
+  "period": "daily-2026-05-07",
+  "generated_at": "2026-05-07T18:00:00Z",
+  "summary": "Processed 3 items.\nImpact statements detected: 1.\nFollow-up actions identified: 1.\nFeedback captures: 2.\n- Feedback Moment (Teams Chat): Customer called about a permission issue and we resolved the login error.\n- Feedback Moment (Email): The client provided feedback that our deployment document is unclear.\n- Issue Resolution (ICM): Investigated the incident and identified a root cause in the backend service.",
+  "item_count": 3
+}
